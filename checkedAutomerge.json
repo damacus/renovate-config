@@ -5,7 +5,7 @@
   "platformAutomerge": false,
   "ignoreTests": false,
   "internalChecksAsSuccess": false,
-  "internalChecksFilter": "none",
+  "internalChecksFilter": "flexible",
   "prCreation": "immediate",
   "minimumReleaseAge": "48 hours",
   "minimumReleaseAgeBehaviour": "timestamp-required"
