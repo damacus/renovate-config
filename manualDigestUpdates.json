@@ -1,0 +1,5 @@
+{
+  "description": "Keep digest-only changes available for manual review",
+  "automerge": false,
+  "minimumReleaseAge": null
+}
